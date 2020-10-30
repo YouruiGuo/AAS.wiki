@@ -47,5 +47,6 @@ The system has two modes: "discovery" and "therapeutic". The learning agent oper
 * The agent deals with the data (csv file) from the APP.
 
 ## System Design
-User Story
+[User Stories](https://github.com/YouruiGuo/AAS/wiki/User-Stories)
+
 ![](https://github.com/YouruiGuo/AAS/blob/main/img/aas.png)
