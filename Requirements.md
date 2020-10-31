@@ -6,15 +6,15 @@ The contents of personal sound library are based in part on the patient's sound 
 * Group sounds by keywords
 
 > Example: 
-> * Given some keywords (Japanese garden, white noise, ...), ask the subject to select some keywords.
-> * Find out the most related 10 sounds.
+> * Given some keywords (Japanese garden, white noise, ...), ask the subject to select preferred keywords.
+> * Determine the most related 10 sounds.
 
 ## Volume Calibration
 The volume setting of sounds should be calibrated before the experiment.
 
 > Example:
 > * Play bird sound.
-> * Ask the subject to tune the volume using a slide bar.
+> * Ask the subject to tune the volume using a slider.
 
 ## Two Modes 
 The system has two modes: "discovery" and "therapeutic". The learning agent operates on a five-minute "time step".
@@ -29,12 +29,12 @@ The system has two modes: "discovery" and "therapeutic". The learning agent oper
 
 ### "Therapeutic" Mode
 * When the patient is anxious.
-* The agent ‘sticks’ with an action when it receives a reward indicating that a relaxation response has been elicited by the patient, <br /> and it associates the action it took with that response. `action with an action value greater than a threshold.`
+* The agent ‘sticks’ with an action when it receives a reward indicating that a relaxation response has been elicited by the patient, and it associates the action it took with that response. `action with an action value greater than a threshold.`
 * Switching sound: choose the action with the (second) highest action value, when the reward indicates that the patient is no longer relaxed.
 
 ### Switching Modes
 * Patient starts feeling anxious. (Discovery -> Therapeutic)
-* Patient feels well, and intends to hear more sounds. (Therapeutic -> Discovery) <br /> e.g. pre-surgery protocol
+* Patient feels well, and intends to hear more sounds. (Therapeutic -> Discovery) e.g. pre-surgery protocol
 
 ### Manual Overrides
 * Stop or mute.
