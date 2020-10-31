@@ -8,7 +8,7 @@
 
 ***
 
-* As a server, I can get data from the HRV APP every 5 minute (or in real time).
+* As a server, I can get data from the HRV APP every 5 minutes (or in real time).
 * As a server, I can calculate the reward (analyze the relaxation level) based on the HRV data. 
 * As a server, I can open a URL for playing sounds.
 * As a server, I have a list of sounds (keywords & URLs).
