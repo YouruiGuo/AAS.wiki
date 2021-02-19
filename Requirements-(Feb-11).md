@@ -19,7 +19,7 @@
  > * Good: increase it; Bad: decrease it and go to the second highest value
 
 ### 6. Logging function, write data to a file. (Done)
- * timestamp, action, soundscape, heart rate, value function
+ * timestamp, action, soundscape, soundscape index, heart rate, value function, mode
 
 ### 7. Fix bug (Done)
  * Loading soundscape using By.id('mute')
