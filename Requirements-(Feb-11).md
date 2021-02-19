@@ -9,8 +9,8 @@
  * Auto-next: Depends on the heart rate
  * Pause/resume: no penalty
 
-### 5. Training and therapeutic mode
- * Training:
+### 5. Training and therapeutic mode 
+ * Training: (Done)
  > * Epsilon-greedy with a large epsilon;
  > * Switch also epsilon-greedy.
  * Therapeutic:
@@ -18,5 +18,5 @@
  > * Play the sound with the highest value.
  > * Good: increase it; Bad: decrease it and go to the second highest value
 
-### 6. Logging function, write data to a file.
+### 6. Logging function, write data to a file. (Done)
  * timestamp, action, soundscape, heart rate, value function
