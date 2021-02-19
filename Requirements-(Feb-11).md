@@ -5,15 +5,15 @@
 ### 3. Plot the data for comparing webcam and pulse sensor, correlation.
 
 ### 4. Switch button, auto-next, pause/resume.
- * Switch button: Maximum penalty
- * Auto-next: Depends on the heart rate
- * Pause/resume: no penalty
+ * Switch button: Maximum penalty (Done)
+ * Auto-next: Depends on the heart rate (Done)
+ * Pause/resume: no penalty (Done)
 
 ### 5. Training and therapeutic mode 
  * Training: (Done)
  > * Epsilon-greedy with a large epsilon;
  > * Switch also epsilon-greedy.
- * Therapeutic:
+ * Therapeutic: (Done)
  > * Assigned value function or starts with 0s (pick randomly).
  > * Play the sound with the highest value.
  > * Good: increase it; Bad: decrease it and go to the second highest value
