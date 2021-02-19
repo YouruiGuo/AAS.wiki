@@ -20,3 +20,6 @@
 
 ### 6. Logging function, write data to a file. (Done)
  * timestamp, action, soundscape, heart rate, value function
+
+### 7. Fix bug
+ * Loading soundscape using div.contextplay
