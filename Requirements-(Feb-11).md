@@ -23,3 +23,5 @@
 
 ### 7. Fix bug (Done)
  * Loading soundscape using By.id('mute')
+
+Have to fix this bug: pause and press next, two sounds will be played at the same time.
