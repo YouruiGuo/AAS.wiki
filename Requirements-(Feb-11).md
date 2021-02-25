@@ -1,4 +1,4 @@
-### 1. Add a master volume slider
+### 1. Add a master volume slider (done)
 
 ### 2. Add a filter to webcam heart rate monitor, smoothing function.
 
@@ -24,4 +24,4 @@
 ### 7. Fix bug (Done)
  * Loading soundscape using By.id('mute')
 
-Have to fix this bug: pause and press next, two sounds will be played at the same time.
+ * Have to fix this bug: pause and press next, two sounds will be played at the same time. (done)
